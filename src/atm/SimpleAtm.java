@@ -1,4 +1,4 @@
-package oops3;
+package atm;
 
 import java.util.Scanner;
 

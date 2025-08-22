@@ -1,4 +1,4 @@
-package oops;
+package parking_lot;
 
 public abstract class Vehicle {
 

@@ -1,4 +1,4 @@
-package oops2;
+package banking_system;
 
 public class MainImplementation {
 

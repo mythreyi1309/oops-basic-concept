@@ -1,4 +1,4 @@
-package oops;
+package parking_lot;
 
 import java.util.Scanner;
 

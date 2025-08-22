@@ -1,21 +1,21 @@
-package oops;
+package parking_lot;
 
-public class Bike extends Vehicle {
+public class Bus extends Vehicle{
 
-	public Bike(String owner, int vehicleNo) {
-		super(owner,vehicleNo);
+	public Bus(String owner,int vehicleNumber) {
+		super(owner,vehicleNumber);
 	}
 
 	@Override
 	int getCharge() {
 		// TODO Auto-generated method stub
-		return 35;
+		return 80;
 	}
 	
 	@Override
 	public String toString() {
 		// TODO Auto-generated method stub
-		return "Bike";
+		return "Bus";
 	}
 
 }

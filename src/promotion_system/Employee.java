@@ -1,4 +1,4 @@
-package oops5;
+package promotion_system;
 
 public class Employee {
 	
