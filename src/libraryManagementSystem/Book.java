@@ -1,4 +1,4 @@
-package library_system;
+package libraryManagementSystem;
 
 public class Book {
 	private String title;

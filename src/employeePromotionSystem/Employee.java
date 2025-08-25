@@ -1,4 +1,4 @@
-package promotion_system;
+package employeePromotionSystem;
 
 public class Employee {
 	
